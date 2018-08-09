@@ -17,7 +17,14 @@ The following trail contains the necessary information for each component of Fle
         - [Center Horizontal Alignment](#center-horizontal-alignment)
         - [Center Vertical Alignment](#center-vertical-alignment)
 - [Updating at Breakpoints](#updating-at-breakpoints)
-
+    - [Toggling Rows](#toggling-rows)
+        - [Rows at Phone Breakpoint](#rows-at-phone-breakpoint)
+        - [Rows at Tablet Breakpoint](#rows-at-tablet-breakpoint)
+        - [Rows at Desktop Breakpoint](#rows-at-desktop-breakpoint)
+    - [Toggling Columns](#toggling-columns)
+        - [Columns at Phone Breakpoint](#columns-at-phone-breakpoint)
+        - [Columns at Tablet Breakpoint](#columns-at-tablet-breakpoint)
+        - [Columns at Desktop Breakpoint](#columns-at-desktop-breakpoint)
 ## BEM Syntax
 
 Flex-Grid is built around BEM methodology. As a result, no extra stylesheets are needed in order to run it. All behavior is used through classes in the following format:
@@ -278,7 +285,7 @@ One of the best parts of Flex-Grid is the use of media queries to toggle layout 
 
 In order to alter any content inside of a grid container, different modifier classes can be used:
 
-### Toggling rows
+### Toggling Rows
 
 #### Rows at Phone Breakpoint
 
@@ -403,7 +410,7 @@ In order to change the number of rows at the desktop breakpoint, the `.grid__row
 </div>
 ````
 
-### Toggling columns
+### Toggling Columns
 
 #### Columns at Phone Breakpoint
 
