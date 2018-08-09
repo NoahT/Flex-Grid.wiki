@@ -25,6 +25,8 @@ The following trail contains the necessary information for each component of Fle
         - [Columns at Phone Breakpoint](#columns-at-phone-breakpoint)
         - [Columns at Tablet Breakpoint](#columns-at-tablet-breakpoint)
         - [Columns at Desktop Breakpoint](#columns-at-desktop-breakpoint)
+    - [Hiding Grid Elements](#hiding-grid-elements)
+
 ## BEM Syntax
 
 Flex-Grid is built around BEM methodology. As a result, no extra stylesheets are needed in order to run it. All behavior is used through classes in the following format:
@@ -530,6 +532,79 @@ In order to change the number of columns at the desktop breakpoint, the `.grid__
         </div>
         <div class="grid__item">
             dog.
+        </div>
+    </div>
+</div>
+````
+
+### Hiding Grid Elements
+
+There are cases where some parts of a display should be hidden at different breakpoints. The following classes allow for this to happen:
+
+#### Hiding Grid Elements at Phone Breakpoint
+
+In order to hide a grid element at the phone breakpoint, the class `.grid--hidden-phone` should be added. The following markup hides the display at the phone breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__row grid--hidden-phone">
+        <div class="grid__item grid__item--1">
+            The
+        </div>
+        <div class="grid__item grid__item--1">
+            quick
+        </div>
+        <div class="grid__item grid__item--1">
+            brown
+        </div>
+        <div class="grid__item grid__item--1">
+            fox
+        </div>
+    </div>
+</div>
+````
+
+#### Hiding Grid Elements at Tablet Breakpoint
+
+In order to hide a grid element at the tablet breakpoint, the class `.grid--tablet-phone` should be added. The following markup hides the display at the tablet breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__row grid--hidden-tablet">
+        <div class="grid__item grid__item--1">
+            The
+        </div>
+        <div class="grid__item grid__item--1">
+            quick
+        </div>
+        <div class="grid__item grid__item--1">
+            brown
+        </div>
+        <div class="grid__item grid__item--1">
+            fox
+        </div>
+    </div>
+</div>
+````
+
+#### Hiding Grid Elements at Desktop Breakpoint
+
+In order to hide a grid element at the desktop breakpoint, the class `.grid--hidden-desktop` should be added. The following markup hides the display at the desktop breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__row grid--hidden-desktop">
+        <div class="grid__item grid__item--1">
+            The
+        </div>
+        <div class="grid__item grid__item--1">
+            quick
+        </div>
+        <div class="grid__item grid__item--1">
+            brown
+        </div>
+        <div class="grid__item grid__item--1">
+            fox
         </div>
     </div>
 </div>
