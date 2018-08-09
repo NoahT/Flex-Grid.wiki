@@ -1,21 +1,23 @@
 The following trail contains the necessary information for each component of Flex-Grid:
 - [BEM Syntax](#bem-syntax)
 - [Creating a Grid](#creating-a-grid)
-    - [Creating Grid Elements](#creating-grid-elements)
-        - [Row Behavior](#row-behavior)
-        - [Reverse-row Behavior](#reverse-row-behavior)
-        - [Column Behavior](#column-behavior)
-        - [Reverse-column Behavior](#reverse-column-behavior)
-    - [Creating Grid Items](#creating-grid-items)
-        - [Distributing Space](#distributing-space)
-            - [No Extra Space](#no-extra-space)
-            - [Ratio One](#ratio-one)
-            - [Ratio Two](#ratio-two)
-            - [Ratio Three](#ratio-three)
-            - [Ratio Four](#ratio-four)
-        - [Item Alignment](#item-alignment)
-            - [Center Horizontal Alignment](#center-horizontal-alignment)
-            - [Center Vertical Alignment](#center-vertical-alignment)
+- [Creating Grid Elements](#creating-grid-elements)
+    - [Row Behavior](#row-behavior)
+    - [Reverse-row Behavior](#reverse-row-behavior)
+    - [Column Behavior](#column-behavior)
+    - [Reverse-column Behavior](#reverse-column-behavior)
+- [Creating Grid Items](#creating-grid-items)
+    - [Distributing Space](#distributing-space)
+        - [No Extra Space](#no-extra-space)
+        - [Ratio One](#ratio-one)
+        - [Ratio Two](#ratio-two)
+        - [Ratio Three](#ratio-three)
+        - [Ratio Four](#ratio-four)
+    - [Item Alignment](#item-alignment)
+        - [Center Horizontal Alignment](#center-horizontal-alignment)
+        - [Center Vertical Alignment](#center-vertical-alignment)
+- [Updating at Breakpoints](#updating-at-breakpoints)
+
 ## BEM Syntax
 
 Flex-Grid is built around BEM methodology. As a result, no extra stylesheets are needed in order to run it. All behavior is used through classes in the following format:
@@ -261,6 +263,266 @@ In order to align a component declared with the `.grid__item` class vertically, 
         </div>
         <div class="grid__item">
             fox.
+        </div>
+    </div>
+</div>
+````
+
+## Updating at Breakpoints
+
+One of the best parts of Flex-Grid is the use of media queries to toggle layout changes at different breakpoints. Currently, three breakpoints are set:
+
+- `$breakpoint-phone`, occurs at 0 pixels
+- `$breakpoint-tablet`, occurs at 480 pixels
+- `$breakpoint-desktop`, occurs at 720 pixels
+
+In order to alter any content inside of a grid container, different modifier classes can be used:
+
+### Toggling rows
+
+#### Rows at Phone Breakpoint
+
+In order to change the number of rows at the phone breakpoint, the `.grid__row--phone-[1-6]` class should be placed on a grid element, where the number in brackets is the number of items per row. For instance, the following markup will allow for a three-item row layout past the phone breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__row grid__row--phone-3">
+        <div class="grid__item">
+            The
+        </div>
+        <div class="grid__item">
+            quick
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            fox
+        </div>
+        <div class="grid__item">
+            jumps
+        </div>
+        <div class="grid__item">
+            over
+        </div>
+        <div class="grid__item">
+            the
+        </div>
+        <div class="grid__item">
+            lazy
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            dog.
+        </div>
+    </div>
+</div>
+````
+
+#### Rows at Tablet Breakpoint
+
+In order to change the number of rows at the tablet breakpoint, the `.grid__row--tablet-[1-6]` class should be placed on a grid element, where the number in brackets is the number of items per row. For instance, the following markup will allow for a two-item row layout past the phone breakpoint, and a three-item row layout past the tablet breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__row grid__row--phone-2 grid__row--tablet-3">
+        <div class="grid__item">
+            The
+        </div>
+        <div class="grid__item">
+            quick
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            fox
+        </div>
+        <div class="grid__item">
+            jumps
+        </div>
+        <div class="grid__item">
+            over
+        </div>
+        <div class="grid__item">
+            the
+        </div>
+        <div class="grid__item">
+            lazy
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            dog.
+        </div>
+    </div>
+</div>
+````
+
+#### Rows at Desktop Breakpoint
+
+In order to change the number of rows at the desktop breakpoint, the `.grid__row--desktop-[1-6]` class should be placed on a grid element, where the number in brackets is the number of items per row. For instance, the following markup will allow for a two-item row layout past the tablet breakpoint, and a three-item row layout past the desktop breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__row grid__row--tablet-2 grid__row--desktop-3">
+        <div class="grid__item">
+            The
+        </div>
+        <div class="grid__item">
+            quick
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            fox
+        </div>
+        <div class="grid__item">
+            jumps
+        </div>
+        <div class="grid__item">
+            over
+        </div>
+        <div class="grid__item">
+            the
+        </div>
+        <div class="grid__item">
+            lazy
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            dog.
+        </div>
+    </div>
+</div>
+````
+
+### Toggling columns
+
+#### Columns at Phone Breakpoint
+
+In order to change the number of columns at the phone breakpoint, the `.grid__column--phone-[1-6]` class should be placed on a grid element, where the number in brackets is the number of items per column. For instance, the following markup will allow for a three-item column layout past the phone breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__column grid__column--phone-3">
+        <div class="grid__item">
+            The
+        </div>
+        <div class="grid__item">
+            quick
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            fox
+        </div>
+        <div class="grid__item">
+            jumps
+        </div>
+        <div class="grid__item">
+            over
+        </div>
+        <div class="grid__item">
+            the
+        </div>
+        <div class="grid__item">
+            lazy
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            dog.
+        </div>
+    </div>
+</div>
+````
+
+#### Columns at Tablet Breakpoint
+
+In order to change the number of columns at the tablet breakpoint, the `.grid__column--tablet-[1-6]` class should be placed on a grid element, where the number in brackets is the number of items per column. For instance, the following markup will allow for a two-item column layout past the phone breakpoint, and a three-item column layout past the tablet breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__column grid__column--phone-2 grid__column--tablet-3">
+        <div class="grid__item">
+            The
+        </div>
+        <div class="grid__item">
+            quick
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            fox
+        </div>
+        <div class="grid__item">
+            jumps
+        </div>
+        <div class="grid__item">
+            over
+        </div>
+        <div class="grid__item">
+            the
+        </div>
+        <div class="grid__item">
+            lazy
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            dog.
+        </div>
+    </div>
+</div>
+````
+
+#### Columns at Desktop Breakpoint
+
+In order to change the number of columns at the desktop breakpoint, the `.grid__column--desktop-[1-6]` class should be placed on a grid element, where the number in brackets is the number of items per column. For instance, the following markup will allow for a two-item column layout past the tablet breakpoint, and a three-item column layout past the desktop breakpoint:
+
+````
+<div class="grid">
+    <div class="grid__column grid__column--tablet-2 grid__column--desktop-3">
+        <div class="grid__item">
+            The
+        </div>
+        <div class="grid__item">
+            quick
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            fox
+        </div>
+        <div class="grid__item">
+            jumps
+        </div>
+        <div class="grid__item">
+            over
+        </div>
+        <div class="grid__item">
+            the
+        </div>
+        <div class="grid__item">
+            lazy
+        </div>
+        <div class="grid__item">
+            brown
+        </div>
+        <div class="grid__item">
+            dog.
         </div>
     </div>
 </div>
