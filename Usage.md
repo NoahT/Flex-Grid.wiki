@@ -26,6 +26,9 @@ The following trail contains the necessary information for each component of Fle
         - [Columns at Tablet Breakpoint](#columns-at-tablet-breakpoint)
         - [Columns at Desktop Breakpoint](#columns-at-desktop-breakpoint)
     - [Hiding Grid Elements](#hiding-grid-elements)
+        - [Hiding Grid Elements at Phone Breakpoint](#hiding-grid-elements-at-phone-breakpoint)
+        - [Hiding Grid Elements at Tablet Breakpoint](#hiding-grid-elements-at-tablet-breakpoint)
+        - [Hiding Grid Elements at Desktop Breakpoint](#hiding-grid-elements-at-desktop-breakpoint)
 
 ## BEM Syntax
 
